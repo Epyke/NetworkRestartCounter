@@ -6,4 +6,4 @@ I noticed my router was taking roughly an hour to restore internet access after 
 
 I contacted my ISP, and a few days later they told me the issue was resolved. To verify their fix, I quickly wrote this script to track exactly how long the router takes to reconnect after a reboot. Surprisingly, the issue was fixed it took just 7min and 14s :)
 
-![image.png](../../Pictures/image.png)
+![image.png](./result.png)
