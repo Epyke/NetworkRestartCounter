@@ -1,5 +1,4 @@
 import subprocess as sp
-import time
 process = sp.Popen(["ping", "-t", "-w", "1000", "1.1.1.1"], stdout=sp.PIPE, text=True)
 res = 0
 outtage = False
